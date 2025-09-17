@@ -7,14 +7,12 @@ headers = []
 [functions."*"]
 
 [build]
-publish = "/Users/kanish/Downloads/luxe with admin/admin-panel/dist"
+publish = "/Users/kanish/Downloads/luxe-admin/dist"
 publishOrigin = "config"
 commandOrigin = "config"
-base = "/Users/kanish/Downloads/luxe with admin/admin-panel"
 command = "npm run build"
 
 [build.environment]
-NODE_VERSION = "20"
 
 [build.processing]
 
